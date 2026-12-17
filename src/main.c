@@ -13,6 +13,7 @@ int main(int argc,char **argv){
     } else if(strcmp(argv[1],"restore")==0){
         const char *snap=argv[2]; const char *outdir=argv[3];
         for(int i=4;i<argc;i++) if(strcmp(argv[i],"--repo")==0) repo=argv[++i];
+        return backupd_restore(repo,snap,outdir);
     } else if(strcmp(argv[1],"serve")==0){
         int port=8080;
         for(int i=2;i<argc;i++){
