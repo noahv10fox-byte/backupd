@@ -26,15 +26,6 @@ typedef struct {
     char path[BD_MAX_PATH];
     long size;
     uint32_t crc;
-    char *hashes; /* n * 1024 bytes, null-terminated hex */
-    int nchunks;
-    int cap;
-} bd_tmp_unused_t;
-
-typedef struct {
-    char path[BD_MAX_PATH];
-    long size;
-    uint32_t crc;
     char *hashes; /* nchunks * 65 bytes, null-terminated hex */
     int nchunks;
 } bd_file_t;
